@@ -46,7 +46,7 @@ Welcome to the [Luban_iOS](https://github.com/GuoZhiQiang/Luban_iOS) wiki!
 
   ```
    image:    An object of UIImage, this is the image you want to be compressed
-   withMask: Text of watermark you custom (NSString)
+   withMask: Text of watermark you custom (NSString *)
    withCustomImage: If you want to use a image you like as the watermark, please provide correct image name
   ```
 
